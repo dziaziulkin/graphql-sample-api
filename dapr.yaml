@@ -1,0 +1,14 @@
+version: 1
+apps:
+  - appID: graphql-api
+    appDirPath: ./src/Sample.Api.GraphQL
+    appPort: 8080
+    command: ["dotnet", "run"]
+  - appID: orders-service
+    appDirPath: ./src/Sample.Services.Orders
+    appPort: 8081
+    command: ["dotnet", "run"]
+  - appID: users-service
+    appDirPath: ./src/Sample.Services.Users
+    appPort: 8082
+    command: ["dotnet", "run"]

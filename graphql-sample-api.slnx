@@ -1,0 +1,9 @@
+<Solution>
+    <Folder Name="/src/">
+        <Project Path="src/Sample.Api.GraphQL/Sample.Api.GraphQL.csproj" />
+        <Project Path="src/Sample.Services.Orders/Sample.Services.Orders.csproj" />
+        <Project Path="src/Sample.Services.Orders.Contracts/Sample.Services.Orders.Contracts.csproj" />
+        <Project Path="src/Sample.Services.Users/Sample.Services.Users.csproj" />
+        <Project Path="src/Sample.Services.Users.Contracts/Sample.Services.Users.Contracts.csproj" />
+    </Folder>
+</Solution>
